@@ -1,6 +1,8 @@
-# XHS_AirplayDelay（小红书 AirPlay 音画同步）
+# XHS_AirplayDelay（小红书 AirPlay 音画同步 / 声音延迟修复）
 
-一个极简、零开销的 Chrome 扩展程序（Manifest V3），专门解决 **macOS + Chrome + AirPlay 音箱** 浏览小红书网页版视频时声音明显滞后（音画不同步）的问题。
+一个极简、零开销的 Chrome 扩展程序（Manifest V3），专门解决 **macOS + Chrome + AirPlay 音箱** 浏览小红书网页版视频时**声音延迟、声音慢几秒、音画不同步**的问题。
+
+> Fix **Xiaohongshu** (RED / XHS) video audio delay and lip-sync issues over **AirPlay** in **Chrome** on **macOS** with zero extra GPU overhead.
 
 ---
 
